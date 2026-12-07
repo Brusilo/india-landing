@@ -5,7 +5,7 @@ window.TUTU_DAILY_PRICES={
     "rateDate": "2026-12-05",
     "rubToInr": 1.11591699,
     "source": "https://www.cbr.ru/scripts/XML_daily.asp",
-    "updatedAt": "2026-12-07T02:37:30+03:00"
+    "updatedAt": "2026-12-07T07:47:22+03:00"
   },
   "quotes": {
     "currency": "RUB",
@@ -24,7 +24,7 @@ window.TUTU_DAILY_PRICES={
       "h11": 2520,
       "h12": 9008,
       "h13": 1291,
-      "h2": 1440,
+      "h2": 1530,
       "h4": 4675,
       "h5": 8160,
       "h6": 3564,
@@ -36,12 +36,12 @@ window.TUTU_DAILY_PRICES={
       "r1": 644,
       "r10": 4931,
       "r11": 1622,
-      "r12": 1565,
+      "r12": 1897,
       "r13": 1502,
       "r14": 3169,
       "r2": 43004,
       "r3": 609,
-      "r4": 1565,
+      "r4": 2042,
       "r5": 1708,
       "r6": 2825,
       "r7": 1622,
@@ -49,6 +49,6 @@ window.TUTU_DAILY_PRICES={
       "r9": 1221
     },
     "source": "Public Tutu date-specific booking search (one adult; hotels one room/night)",
-    "updatedAt": "2026-12-07T02:37:30+03:00"
+    "updatedAt": "2026-12-07T07:47:22+03:00"
   }
 };
