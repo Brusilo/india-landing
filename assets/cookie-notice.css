@@ -55,3 +55,10 @@
 .cookie-notice__accept:hover {
   background: #642ccd;
 }
+
+@media (max-width: 599.98px) {
+  .cookie-notice {
+    right: max(16px, env(safe-area-inset-right));
+    margin-inline: auto;
+  }
+}
