@@ -4300,14 +4300,14 @@ html:lang(hi) .hero .pill svg { transform: translateY(-1px); }
   .footer .footer-logo { height: 38px !important; }
 }
 
-/* Footer text 1px larger everywhere (headings above: 15 -> 16px). */
-.footer .footer-site { font-size: 16px !important; }
 @media (max-width: 1100.98px) {
   .footer .mobile-footer-group span, .footer .mobile-footer-group a { font-size: 16px !important; }
+  .footer .footer-site,
   .footer .legal { font-size: 13px !important; }
 }
 @media (min-width: 1101px) {
   .footer .footer-col a { font-size: 15.5px !important; }
+  .footer .footer-site,
   .footer .legal { font-size: 13.5px !important; }
 }
 
@@ -4595,8 +4595,17 @@ footer .footer-site, footer .legal, footer .legal a { font-weight: 400 !importan
   #hotels .hotel-offer__plate.is-copied::before { animation: promo-copy-tap-plate 1s ease forwards; }
 }
 
-/* Footer small print: its links (the exchange-rate source) look like the
-   other footer links, muted and without the browser's default blue. */
+.footer {
+  --footer-secondary-text: rgba(255,255,255,.73);
+}
+.footer-col a,
+.footer .legal {
+  color: var(--footer-secondary-text);
+}
+.footer .footer-site {
+  color: rgba(255,255,255,.83);
+}
+
 footer .legal a { color: inherit; text-decoration: none; transition: color .15s ease; }
 footer .legal a:hover { color: var(--white, #fff); }
 
@@ -4604,7 +4613,6 @@ footer .legal a:hover { color: var(--white, #fff); }
   display: grid;
   justify-items: start;
   gap: 5px;
-  color: rgba(255,255,255,.88);
 }
 .footer .footer-legal-links a:hover,
 .footer .footer-legal-links a:focus-visible {
