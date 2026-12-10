@@ -4290,10 +4290,6 @@ html:lang(hi) .hero .pill svg { transform: translateY(-1px); }
   .footer-app-col .stores { width: 52px !important; height: 238px !important; gap: 10px !important; }
   .footer-app-col .stores a { flex: 1 1 0 !important; border-radius: 12px !important; background: #fff; }
 }
-@media (min-width: 1101px) {
-  .footer .footer-site { margin-bottom: 0 !important; }
-  .footer .legal { margin-top: 5px !important; }
-}
 /* Every footer heading in the same semibold weight and size. */
 .footer .footer-app-title, .footer .footer-col h4 { font-weight: 600 !important; font-size: 16px !important; }
 @media (min-width: 1101px) {
@@ -4311,13 +4307,9 @@ html:lang(hi) .hero .pill svg { transform: translateY(-1px); }
   .footer .legal { font-size: 13.5px !important; }
 }
 
-/* Pass 353 — phone and tablet footer: tighter rows (sections 60 -> 48px,
-   bottom text line-height 1.7 -> 1.45); tablets drop the QR and show the four
-   store buttons in one row, as on phones. */
+/* Tighter section rows on phones and tablets, with store buttons in a row. */
 @media (max-width: 1100.98px) {
   .footer .footer-toggle { padding-top: 6px !important; padding-bottom: 6px !important; min-height: 48px !important; }
-  .footer .legal { line-height: 1.45 !important; }
-  .footer .footer-site { line-height: 1.4 !important; }
 }
 @media (min-width: 768px) and (max-width: 1100.98px) {
   .footer-app-col .qr { display: none !important; }
@@ -4609,13 +4601,17 @@ footer .footer-site, footer .legal, footer .legal a { font-weight: 400 !importan
 footer .legal a { color: inherit; text-decoration: none; transition: color .15s ease; }
 footer .legal a:hover { color: var(--white, #fff); }
 
-.footer .footer-legal-links {
+.footer-legal {
   display: grid;
   justify-items: start;
-  gap: 5px;
+  gap: 8px;
 }
-.footer .footer-legal-links a:hover,
-.footer .footer-legal-links a:focus-visible {
+.footer .footer-legal > p {
+  margin: 0;
+  line-height: 1.45;
+}
+.footer-legal a:hover,
+.footer-legal a:focus-visible {
   text-decoration: underline;
 }
 
